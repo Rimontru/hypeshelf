@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+npm-debug.log*
+.pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and cache
+.next
+out
+dist
+build
+
+# Git and IDE
+.git
+.gitignore
+.github
+.cursor
+.vscode
+*.md
+!README.md
+
+# Env (inject at build/run, not from repo)
+.env
+.env.*
+!.env.example
+
+# Convex (backend runs on Convex cloud; no need in image)
+convex/_generated
+
+# Tests and misc
+coverage
+.nyc_output
+*.test.*
+*.spec.*
+Dockerfile*
+.dockerignore
